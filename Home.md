@@ -3,9 +3,27 @@ Welcome to the parameter-framework-plugins-filesystem wiki!
 Most of the details are described in the [main Readme file](https://github.com/01org/parameter-framework-plugins-filesystem/blob/master/README.md).
 
 # Compatibility Matrix
+At the top: parameter-framework core versions
 
-At the top: parameter-framework core versions, on the left: filesystem plugin versions). Marked boxes have been tested:
+On the left: filesystem plugin versions.
+ - X have been successfully tested
+ - :skull: are known to be incompatible
+ - Unmarked are untested and might or might not work
 
- PFW core version                 | v2.3.0 | v2.4.0 | v2.4.1 | v2.4.2 |
-:---------------------------------|:------:|:------:|:------:|:------:|
- [v1.0.0](../releases/tag/v1.0.0) | X      | X      | X      | X      |
+For linux (cmake):
+
+ PF core version                 | v2.3.* - v2.5.* | v2.6.*  |
+:---------------------------------|:---------------:|:-------:|
+ [v1.0.0](../releases/tag/v1.0.0) | X               |         |
+ [v1.0.1](../releases/tag/v1.0.1) |                 | X       |
+
+For Android (Android.mk):
+
+ PF core version                 | v2.3.* - v2.5.*   | v2.6.*          |
+:---------------------------------|:-----------------:|:---------------:|
+ [v1.0.0](../releases/tag/v1.0.0) | X                 | :skull:         |
+ [v1.0.1](../releases/tag/v1.0.1) | :skull:           | X               |
+
+
+Note: Parameter Framework v2.6.0 introduced an non retro compatible change
+in the android build system.
